@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Engineering Mathematics on Jamie Writes</title>
+    <link>http://localhost:1313/tags/engineering-mathematics/</link>
+    <description>Recent content in Engineering Mathematics on Jamie Writes</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Jul 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/engineering-mathematics/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Engineering Mathematics K.A Stroud</title>
+      <link>http://localhost:1313/booklists/non-fiction/mathematics/engineering-mathematics/</link>
+      <pubDate>Thu, 24 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/booklists/non-fiction/mathematics/engineering-mathematics/</guid>
+      <description>&lt;h1 id=&#34;engineering-mathematics&#34;&gt;Engineering Mathematics&lt;/h1&gt;</description>
+    </item>
+    <item>
+      <title>Complex and imaginary numbers notes</title>
+      <link>http://localhost:1313/notes/mathematics/complex-and-imaginary-numbers/</link>
+      <pubDate>Wed, 23 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/notes/mathematics/complex-and-imaginary-numbers/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,22 @@
+
+
+#booklists-content-container :is(h1, h2, h3, h4 h5, h6) {
+    font-weight: 400;
+}
+#booklists-content-container h1 {
+    font-size: 1.4rem;
+}
+#booklists-content-container h2 {
+    font-size: 1.2rem;
+}
+#booklists-content-container h3 {
+    font-size: 1rem;
+}
+
+
+#booklist-top-level-categories-container {
+    margin-top: 32px;
+    display: flex;
+    flex-direction: row;
+    gap: 8px 16px;
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Operational Amplifiers on Jamie Writes</title>
+    <link>http://localhost:1313/tags/operational-amplifiers/</link>
+    <description>Recent content in Operational Amplifiers on Jamie Writes</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 23 Jul 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/operational-amplifiers/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Active and Passive Filters</title>
+      <link>http://localhost:1313/notes/electronics/active-vrs-passive-filters/</link>
+      <pubDate>Wed, 23 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/notes/electronics/active-vrs-passive-filters/</guid>
+      <description>&lt;h2 id=&#34;active-filters&#34;&gt;Active filters&lt;/h2&gt;&#xA;&lt;p&gt;Active filters are filters built using active components such as [[operational amplifiers]] and [[transistors]], in combination with passive components such as resistors and capacitors&lt;/p&gt;&#xA;&lt;h3 id=&#34;key-features-of-active-filters&#34;&gt;Key features of active filters&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Provide gain / amplify signals&lt;/li&gt;&#xA;&lt;li&gt;Need an external power supply for the active components&lt;/li&gt;&#xA;&lt;li&gt;Easier to tune and adjust for precise filter characteristics&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;passive-filters&#34;&gt;Passive filters&lt;/h2&gt;&#xA;&lt;p&gt;Made with passive components, capacitors, resistors, inductors&lt;/p&gt;&#xA;&lt;p&gt;No external power&lt;/p&gt;&#xA;&lt;p&gt;Can handle high frequencies&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Introduction to Op Amps</title>
+      <link>http://localhost:1313/notes/electronics/introduction-to-operational-amplifiers/</link>
+      <pubDate>Thu, 03 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/notes/electronics/introduction-to-operational-amplifiers/</guid>
+      <description>&lt;h1 id=&#34;op-amps&#34;&gt;Op Amps&lt;/h1&gt;&#xA;&lt;h1 id=&#34;non-inverting&#34;&gt;Non inverting&lt;/h1&gt;&#xA;&lt;p&gt;Vin goes to the&lt;/p&gt;&#xA;&lt;p&gt;1 + R2/R1 = Gain&lt;/p&gt;&#xA;&lt;p&gt;Vin = Vout * R1/(R1+R2)&lt;/p&gt;&#xA;&lt;p&gt;![[Pasted image 20250703235117.png]]&lt;/p&gt;&#xA;&lt;p&gt;Op amp will keep the voltage between the positive and negative inputs the same&lt;/p&gt;&#xA;&lt;p&gt;because the Vout is connected to a potential divider, Vout must increase so that the Vinto the op amp stays the same&lt;/p&gt;&#xA;&lt;h1 id=&#34;inverting&#34;&gt;Inverting&lt;/h1&gt;&#xA;&lt;p&gt;Second law of op amps is that the input must draw no current&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,14 @@
+{{define "main"}}
+<div class="page-container">
+    <h1>{{.Title}}</h1>
+    <div class="divider"></div>
+    <div class="page-meta-container">
+        <time>{{ .Date.Format "January 2, 2006" }}</time>
+        {{ partial "terms.html" (dict "taxonomy" "tags" "page" .) }}
+    </div>
+    <div class="divider"></div>
+    <div class="page-content-container">
+        {{.Content}}
+    </div>
+</div>
+{{end}}

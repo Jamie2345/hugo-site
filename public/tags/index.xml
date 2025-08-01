@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tags on Jamie Writes</title>
+    <link>http://localhost:1313/tags/</link>
+    <description>Recent content in Tags on Jamie Writes</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Jul 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Engineering Mathematics</title>
+      <link>http://localhost:1313/tags/engineering-mathematics/</link>
+      <pubDate>Thu, 24 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/engineering-mathematics/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Active Filters</title>
+      <link>http://localhost:1313/tags/active-filters/</link>
+      <pubDate>Wed, 23 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/active-filters/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Complex Numbers</title>
+      <link>http://localhost:1313/tags/complex-numbers/</link>
+      <pubDate>Wed, 23 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/complex-numbers/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Electronics Filters</title>
+      <link>http://localhost:1313/tags/electronics-filters/</link>
+      <pubDate>Wed, 23 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/electronics-filters/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Operational Amplifiers</title>
+      <link>http://localhost:1313/tags/operational-amplifiers/</link>
+      <pubDate>Wed, 23 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/operational-amplifiers/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Passive Filters</title>
+      <link>http://localhost:1313/tags/passive-filters/</link>
+      <pubDate>Wed, 23 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/passive-filters/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Blue</title>
+      <link>http://localhost:1313/tags/blue/</link>
+      <pubDate>Wed, 15 Mar 2023 11:00:00 -0700</pubDate>
+      <guid>http://localhost:1313/tags/blue/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Green</title>
+      <link>http://localhost:1313/tags/green/</link>
+      <pubDate>Wed, 15 Mar 2023 11:00:00 -0700</pubDate>
+      <guid>http://localhost:1313/tags/green/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Red</title>
+      <link>http://localhost:1313/tags/red/</link>
+      <pubDate>Wed, 15 Mar 2023 11:00:00 -0700</pubDate>
+      <guid>http://localhost:1313/tags/red/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

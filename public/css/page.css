@@ -1,0 +1,56 @@
+.page-container {
+    margin: 0 10px;
+}
+
+.tags-list {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+    gap: 4px 12px;
+    list-style: none;
+}
+
+.page-meta-container {
+    padding: 12px 0;
+}
+
+.page-content-container {
+    margin-top: 3rem;
+}
+
+.page-content-container :is(h1, h2, h3, h4, h5, h6) {
+    position: relative;
+    padding-left: 0.6em;
+}
+
+.page-content-container :is(h1, h2, h3, h4, h5, h6):before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.1em;
+    bottom: 0.1em;
+    width: 4px;
+    /* red bar, adjust as needed */
+    border-radius: 2px;
+}
+
+.page-content-container h1:before {
+    background-color: #e63946;
+}
+.page-content-container h2:before {
+    background-color: #7765E3;
+}
+.page-content-container h3:before {
+    background-color: #3B60E4;
+}
+.page-content-container h4:before {
+    background-color: #BACBA9;
+}
+.page-content-container h5:before {
+    background-color: #BBACC1;
+}
+.page-content-container h6:before {
+    background-color: #F1FFE7;
+}

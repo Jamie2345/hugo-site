@@ -1,0 +1,17 @@
+{{define "main"}}
+<h2 class="recent-posts-title">{{.Title}}</h2>
+<div id="booklists-content-container">
+    {{.Content}}
+</div>
+<div id="booklist-books-container">
+    {{range .Pages}}
+    <div class="book">
+        <h2><a href="{{.RelPermalink}}">{{.Title}}</a></h2>
+        <p>{{.Description}}</p>
+        <div class="book-tags-container">
+            {{ partial "terms.html" (dict "taxonomy" "tags" "page" .) }}
+        </div>
+    </div>
+    {{end}}
+</div>
+{{end}}

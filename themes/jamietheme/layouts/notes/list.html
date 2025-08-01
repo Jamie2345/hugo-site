@@ -1,0 +1,42 @@
+{{ define "main" }}
+{{ .Content }}
+
+<div>
+    <h2 class="recent-posts-title">{{ .Title }}</h2>
+    <div class="posts-container">
+
+        {{ $pages := slice }}
+
+        {{ with .File }}
+            {{ $dir := .Dir }}
+            {{ if eq $dir "notes/" }}
+                {{ $pages = where $.Site.RegularPages "Section" "notes" }}
+            {{ else }}
+                {{ $pages = where $.Site.RegularPages "File.Dir" "eq" $dir }}
+            {{ end }}
+        {{ else }}
+            {{ $pages = where .Site.RegularPages "Section" "notes" }}
+        {{ end }}
+
+        {{ range first 20 $pages }}
+        <div class="post-div">
+            <h2 class="post-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+            <div class="post-metadata-div">
+                {{ $dateMachine := .Date | time.Format "2006-01-02T15:04:05-07:00" }}
+                {{ $dateHuman := .Date | time.Format ":date_long" }}
+                <time datetime="{{ $dateMachine }}">{{ $dateHuman }}</time>
+                <a href="/{{ path.Dir .File.Path }}">/{{ path.Dir .File.Path }}</a>
+            </div>
+            <div>
+                <p>{{ .Description }}</p>
+            </div>
+            <div class="post-tags-container">
+                {{ partial "terms.html" (dict "taxonomy" "tags" "page" .) }}
+            </div>
+        </div>
+        {{ end }}
+
+    </div>
+</div>
+{{ end }}
+

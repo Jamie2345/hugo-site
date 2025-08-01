@@ -1,0 +1,14 @@
+{{define "main"}}
+<h2 class="recent-posts-title">{{.Title}}</h2>
+<div id="booklists-content-container">
+    {{.Content}}
+</div>
+<div class="booklists-container">
+    {{range .Sections}}
+        <div class="booklist">
+            <h2><a href="{{.RelPermalink}}">{{.Title}}</a></h2>
+            <p>{{.Description}}</p>
+        </div>
+    {{end}}
+</div>
+{{end}}
